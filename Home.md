@@ -49,10 +49,6 @@ DotTray.Direct only replaces the menu. Everything else (the icon, tooltips, ball
 - [Custom Items](Direct-Custom-Items): your own items and menus
 - [Drawing Reference](Direct-Drawing-Reference): the measuring and drawing contexts
 
-## Upgrading
-
-Coming from DotTray 3.x? See [Upgrading to 4.0](Upgrading-to-v4).
-
 ## Requirements
 
 - .NET 10 or newer

@@ -1,6 +1,6 @@
-**[Home](Home)**
+### [Home](Home)
 
-**DotTray**
+### DotTray
 
 - [Getting Started](DotTray-Getting-Started)
 - [Icons](DotTray-Icons)
@@ -10,7 +10,7 @@
 - [Lifetime, Threading and Errors](DotTray-Lifetime-Threading-and-Errors)
 - [Custom Handlers](DotTray-Custom-Handlers)
 
-**DotTray.Direct**
+### DotTray.Direct
 
 - [Getting Started](Direct-Getting-Started)
 - [Menus and Items](Direct-Menus-and-Items)
@@ -23,8 +23,7 @@
 - [Custom Items](Direct-Custom-Items)
 - [Drawing Reference](Direct-Drawing-Reference)
 
-**More**
+### More
 
-- [Upgrading to 4.0](Upgrading-to-v4)
 - [NuGet: DotTray](https://www.nuget.org/packages/DotTray)
 - [NuGet: DotTray.Direct](https://www.nuget.org/packages/DotTray.Direct)

@@ -6,7 +6,7 @@ DotTray.Direct replaces the native menu of [DotTray](DotTray-Getting-Started) wi
 dotnet add package DotTray.Direct
 ```
 
-This brings in DotTray as well, at exactly the same version. Like DotTray, target `net10.0-windows`.
+This brings in DotTray as well, at exactly the same version. Like DotTray, its Windows only.
 
 ## The first menu
 

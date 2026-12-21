@@ -6,13 +6,7 @@ DotTray puts an icon in the notification area of the Windows taskbar. It talks t
 dotnet add package DotTray
 ```
 
-DotTray is Windows-only and marked with `[SupportedOSPlatform("windows")]`. Target `net10.0-windows` so the compiler doesn't warn about it (CA1416):
-
-```xml
-<PropertyGroup>
-  <TargetFramework>net10.0-windows</TargetFramework>
-</PropertyGroup>
-```
+DotTray is Windows-only and marked with `[SupportedOSPlatform("windows")]`.
 
 ## The first icon
 
